@@ -1,0 +1,14 @@
+.screen { flex-grow: 1; justify-content: space-between; padding: 28px 36px; }
+.status { align-self: center; color: rgb(255, 214, 150); font-size: 26px; letter-spacing: 8px; -unity-font-style: bold; text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6); }
+.bottom { flex-direction: row; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; }
+.gauges { flex-direction: row; background-color: rgba(38, 24, 14, 0.72); border-radius: 14px; padding: 10px 14px; }
+.gauge { align-items: center; min-width: 116px; }
+.value { color: rgb(255, 244, 226); font-size: 40px; height: 58px; -unity-text-align: lower-center; -unity-font-style: bold; }
+.value--main { color: rgb(255, 178, 74); font-size: 52px; }
+.unit { color: rgb(214, 190, 160); font-size: 17px; }
+.buttons { flex-direction: row; }
+.button { min-width: 150px; height: 64px; margin: 0 0 0 12px; border-width: 0; border-radius: 14px; background-color: rgba(38, 24, 14, 0.72); color: rgb(255, 244, 226); font-size: 20px; -unity-font-style: bold; transition: background-color 0.12s; }
+.button--wide { min-width: 270px; }
+.button:hover { background-color: rgba(120, 72, 34, 0.9); }
+.button:active { background-color: rgb(255, 178, 74); color: rgb(38, 24, 14); }
+.button:disabled { opacity: 0.45; }

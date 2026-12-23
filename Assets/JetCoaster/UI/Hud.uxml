@@ -1,0 +1,18 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Hud.uss" />
+    <ui:VisualElement name="screen" class="screen" picking-mode="Ignore">
+        <ui:Label name="status" class="status" picking-mode="Ignore" />
+        <ui:VisualElement class="bottom" picking-mode="Ignore">
+            <ui:VisualElement class="gauges" picking-mode="Ignore">
+                <ui:VisualElement class="gauge"><ui:Label name="speed" text="0" class="value value--main" /><ui:Label text="km/h" class="unit" /></ui:VisualElement>
+                <ui:VisualElement class="gauge"><ui:Label name="height" text="0" class="value" /><ui:Label text="HEIGHT m" class="unit" /></ui:VisualElement>
+                <ui:VisualElement class="gauge"><ui:Label name="load" text="1.0" class="value" /><ui:Label text="LOAD G" class="unit" /></ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="buttons" picking-mode="Ignore">
+                <ui:Button name="camera" text="CAMERA" focusable="false" class="button button--wide" />
+                <ui:Button name="follow" text="BALL" focusable="false" class="button" />
+                <ui:Button name="add" text="+ ADD BALL" focusable="false" class="button" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
